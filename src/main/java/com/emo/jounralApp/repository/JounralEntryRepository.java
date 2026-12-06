@@ -5,13 +5,3 @@ import org.springframework.data.mongodb.repository.MongoRepository;
 
 public interface JounralEntryRepository extends MongoRepository<JounralEntry,String> {
 }
-
-
-
-
-
-
-
-
-
-
