@@ -48,16 +48,3 @@ public class JounralEntry {
         return content;
     }
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
