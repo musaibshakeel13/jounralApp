@@ -1,13 +1,3 @@
-
-
-
-
-
-
-
-
-
-
 package com.emo.jounralApp.Entity;
 
 import com.fasterxml.jackson.annotation.JsonPropertyOrder;
