@@ -1,21 +1,3 @@
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 package com.emo.jounralApp.Service;
 
 import com.emo.jounralApp.Entity.JounralEntry;
