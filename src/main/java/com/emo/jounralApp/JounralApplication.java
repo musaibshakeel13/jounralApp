@@ -1,13 +1,4 @@
 
-
-
-
-
-
-
-
-
-
 package com.emo.jounralApp;
 
 import ;
