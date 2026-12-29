@@ -1,9 +1,6 @@
 
 
 
-
-
-
 package com.emo.jounralApp.repository;
 
 import com.emo.jounralApp.Entity.JounralEntry;
